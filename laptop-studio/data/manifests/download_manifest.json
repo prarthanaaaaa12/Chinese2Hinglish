@@ -1,0 +1,58 @@
+[
+  {
+    "dataset": "flores200",
+    "file": "/Users/prarthana/.gemini/antigravity/scratch/snyptr-expansion/data/raw/flores200_dataset.tar.gz",
+    "bytes": 25585843,
+    "sha256": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6",
+    "license": "CC BY-SA 4.0",
+    "provenance": "human"
+  },
+  {
+    "dataset": "Pangeanic/Cantonese-English-Machine-Translation-Corpus-text",
+    "rows_sampled": 12000,
+    "license": "CC BY 4.0",
+    "provenance": "mixed"
+  },
+  {
+    "dataset": "agentlans/cantonese-chinese",
+    "rows_sampled": 12000,
+    "license": "CC BY-SA 4.0",
+    "provenance": "mixed"
+  },
+  {
+    "dataset": "CMLI-NLP/CUTE-Datasets/bo",
+    "file": "/Users/prarthana/.gemini/antigravity/scratch/snyptr-expansion/data/raw/cute/bo.txt",
+    "lines": 8000,
+    "bytes": 105540863,
+    "sha256": "a142463579b3fa6ef03f1d553bd5297731ffbdf7ce680db44eedbbacc6a0af12",
+    "license": "CC BY 4.0",
+    "provenance": "mixed"
+  },
+  {
+    "dataset": "CMLI-NLP/CUTE-Datasets/uy",
+    "file": "/Users/prarthana/.gemini/antigravity/scratch/snyptr-expansion/data/raw/cute/uy.txt",
+    "lines": 8000,
+    "bytes": 69499503,
+    "sha256": "18873824beda3b4f9315c90b6afce3bcd567392b9c2fbf86a766f8dee2dcdb17",
+    "license": "CC BY 4.0",
+    "provenance": "mixed"
+  },
+  {
+    "dataset": "CMLI-NLP/CUTE-Datasets/zh",
+    "file": "/Users/prarthana/.gemini/antigravity/scratch/snyptr-expansion/data/raw/cute/zh.txt",
+    "lines": 8000,
+    "bytes": 22280229,
+    "sha256": "a7e3688405147279fde6bb79f996824f08192138eccf1bbc01092762c403fc90",
+    "license": "CC BY 4.0",
+    "provenance": "mixed"
+  },
+  {
+    "dataset": "CMLI-NLP/CUTE-Datasets/en",
+    "file": "/Users/prarthana/.gemini/antigravity/scratch/snyptr-expansion/data/raw/cute/en.txt",
+    "lines": 8000,
+    "bytes": 31469983,
+    "sha256": "36d2c8bed8d45022e1ab89814cf4cad5598569fa9a742c79246ca09eba8d7a0f",
+    "license": "CC BY 4.0",
+    "provenance": "mixed"
+  }
+]

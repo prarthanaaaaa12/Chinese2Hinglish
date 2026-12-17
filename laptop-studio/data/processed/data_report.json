@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "raw_total": 77000,
+    "kept_total": 38854,
+    "rejected_script_or_len": 32815,
+    "removed_duplicates": 5331
+  },
+  "balanced_train_total": 14000,
+  "direction_counts": {
+    "eng_Latn->hin_Deva": 3500,
+    "yue_Hant->eng_Latn": 3500,
+    "yue_Hant->zho_Hans": 3500,
+    "zho_Hans->eng_Latn": 3500
+  },
+  "val_flores_dev_per_pair": 997,
+  "test_flores_devtest_per_pair": 1012,
+  "excluded_after_validation": {
+    "cute_datasets": "Misaligned multi-paragraph documents and corrupted Tibetan tokens in parallel-corpus/{bo,uy,zh,en}.txt"
+  }
+}

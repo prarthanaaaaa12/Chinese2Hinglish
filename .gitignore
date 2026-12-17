@@ -1,0 +1,34 @@
+# OS & editor
+.DS_Store
+.idea/
+*.iml
+
+# Python & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Android / Gradle build outputs
+android-app/build/
+android-app/app/build/
+android-app/.gradle/
+android-app/local.properties
+*.apk
+
+# Runtime logs & temp
+laptop-studio/laptop_app/logs/
+*.log
+/tmp/
+
+# Large model binaries distributed via GitHub Release v1.0-models
+# Restore everything automatically with: ./scripts/download_models.sh
+android-app/app/src/main/assets/models/marian_zh_en/*.onnx
+android-app/app/src/main/assets/models/nllb/*.onnx
+android-app/app/src/main/assets/models/sensevoice/model.int8.onnx
+android-app/app/src/main/assets/models/voxlingua/voxlingua107.onnx
+android-app/app/src/main/assets/models/whisper_bo/*.onnx
+android-app/app/src/main/assets/models/whisper_border/decoder_model_merged_quantized.onnx
+laptop-studio/checkpoints/nllb-bo-en-snyptr-v3/
+laptop-studio/checkpoints/opus-mt-zh-en-snyptr/

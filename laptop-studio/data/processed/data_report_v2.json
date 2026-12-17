@@ -1,0 +1,14 @@
+{
+  "total_rows": 25364,
+  "direction_counts": {
+    "asm_Beng->eng_Latn": 2500,
+    "bod_Tibt->eng_Latn": 4364,
+    "eng_Latn->hin_Deva": 3500,
+    "mya_Mymr->eng_Latn": 2500,
+    "npi_Deva->eng_Latn": 2000,
+    "yue_Hant->eng_Latn": 3500,
+    "yue_Hant->zho_Hans": 3500,
+    "zho_Hans->eng_Latn": 3500
+  },
+  "heldout_flores_strings": 407992
+}

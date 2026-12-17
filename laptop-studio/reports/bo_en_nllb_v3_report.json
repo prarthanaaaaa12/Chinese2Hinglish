@@ -1,0 +1,57 @@
+{
+  "model_base": "nllb-dialect-lora-v2 -> LoRA-v3",
+  "train_rows": 19695,
+  "steps": 480,
+  "before": {
+    "apeters_modern_bo_en": {
+      "bleu": 11.34,
+      "chrf": 38.13
+    },
+    "flores_bo_en": {
+      "bleu": 12.11,
+      "chrf": 37.52
+    },
+    "flores_my_en": {
+      "bleu": 26.29,
+      "chrf": 53.31
+    },
+    "flores_as_en": {
+      "bleu": 30.57,
+      "chrf": 58.85
+    },
+    "flores_ne_en": {
+      "bleu": 40.94,
+      "chrf": 66.48
+    }
+  },
+  "after": {
+    "apeters_modern_bo_en": {
+      "bleu": 11.6,
+      "chrf": 38.08
+    },
+    "flores_bo_en": {
+      "bleu": 11.95,
+      "chrf": 36.91
+    },
+    "flores_my_en": {
+      "bleu": 25.92,
+      "chrf": 52.99
+    },
+    "flores_as_en": {
+      "bleu": 30.71,
+      "chrf": 58.78
+    },
+    "flores_ne_en": {
+      "bleu": 40.91,
+      "chrf": 67.08
+    }
+  },
+  "smoke": {
+    "བསྟན་འཛིན་ལགས།": "Thank you.",
+    "ཁྱེད་རང་གི་ལས་ཀ་ག་རེད།": "What is your job?",
+    "ཁྱེད་རང་གི་ཕ་མ་ག་པར་ཡོད་པ་རེད།": "You're not going to be able to get your parents.",
+    "ཁྱེད་རང་གི་ཨ་མ་ལགས་ག་པར་བཞུགས་ཡོད།": "Where is your mother?",
+    "བཀྲ་ཤིས་བདེ་ལེགས། ཁྱེད་རང་སྐུ་གཟུགས་བདེ་པོ་ཡིན་པས།": "You are healthy.",
+    "དེ་རིང་གནམ་གཤིས་ཡག་པོ་འདུག": "Today the weather is nice."
+  }
+}

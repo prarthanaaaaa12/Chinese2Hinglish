@@ -1,0 +1,40 @@
+{
+  "model_base": "Helsinki-NLP/opus-mt-zh-en",
+  "train_pairs": 16998,
+  "steps": 450,
+  "before": {
+    "flores_zho": {
+      "bleu": 21.76,
+      "chrf": 54.32
+    },
+    "flores_yue": {
+      "bleu": 21.58,
+      "chrf": 52.58
+    },
+    "opus100": {
+      "bleu": 44.75,
+      "chrf": 68.4
+    }
+  },
+  "after": {
+    "flores_zho": {
+      "bleu": 22.84,
+      "chrf": 55.2
+    },
+    "flores_yue": {
+      "bleu": 21.22,
+      "chrf": 52.86
+    },
+    "opus100": {
+      "bleu": 43.59,
+      "chrf": 67.88
+    }
+  },
+  "smoke": {
+    "你好，请问你现在在哪里？": "Hello, where are you?",
+    "前方三百米有哨卡，请保持警惕。": "There's a checkpoint 300 meters ahead, please stay alert.",
+    "佢去咗边度？我揾咗佢好耐啦。": "Where did he go? I've seen him for a long time.",
+    "请问去拉萨的路怎么走？": "How do you get to Lhasa?",
+    "我们的电台信号不太好，请再说一遍。": "Our radio signal is not very good, please say it again."
+  }
+}

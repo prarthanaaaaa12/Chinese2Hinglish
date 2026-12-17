@@ -1,0 +1,252 @@
+{
+  "tag": "lora:nllb-dialect-lora-v1",
+  "device": "mps",
+  "metrics": {
+    "zho_Hans->hin_Deva": {
+      "n": 40,
+      "bleu": 15.79,
+      "chrf": 40.7,
+      "ms_per_sent": 393.4
+    },
+    "zho_Hans->eng_Latn": {
+      "n": 40,
+      "bleu": 21.52,
+      "chrf": 54.61,
+      "ms_per_sent": 316.1
+    },
+    "yue_Hant->hin_Deva": {
+      "n": 40,
+      "bleu": 15.71,
+      "chrf": 40.86,
+      "ms_per_sent": 338.6
+    },
+    "yue_Hant->eng_Latn": {
+      "n": 40,
+      "bleu": 23.23,
+      "chrf": 55.56,
+      "ms_per_sent": 304.7
+    },
+    "zho_Hant->hin_Deva": {
+      "n": 40,
+      "bleu": 14.84,
+      "chrf": 39.6,
+      "ms_per_sent": 328.6
+    },
+    "bod_Tibt->hin_Deva": {
+      "n": 40,
+      "bleu": 7.95,
+      "chrf": 30.62,
+      "ms_per_sent": 333.3
+    },
+    "bod_Tibt->eng_Latn": {
+      "n": 40,
+      "bleu": 10.65,
+      "chrf": 38.47,
+      "ms_per_sent": 337.0
+    },
+    "uig_Arab->hin_Deva": {
+      "n": 40,
+      "bleu": 12.97,
+      "chrf": 37.69,
+      "ms_per_sent": 318.9
+    },
+    "uig_Arab->eng_Latn": {
+      "n": 40,
+      "bleu": 20.49,
+      "chrf": 48.88,
+      "ms_per_sent": 279.7
+    },
+    "pivot_yue->zh->hi": {
+      "n": 40,
+      "bleu": 13.0,
+      "chrf": 37.95
+    },
+    "pivot_yue->en->hi": {
+      "n": 40,
+      "bleu": 18.72,
+      "chrf": 44.27
+    }
+  },
+  "samples": {
+    "zho_Hans->hin_Deva": [
+      {
+        "src": "他补充道：“我们现在有 4 个月大没有糖尿病的老鼠，但它们曾经得过该病。”",
+        "ref": "उन्होंने कहा “कि अब हमारे पास 4 महीने उम्र वाले चूहे हैं जिन्हें मधुमेह नहीं है जो मधुमेह के रोगी थे। ”",
+        "hyp": "उन्होंने कहा, \"अरे, हमारे पास चार महीने से मधुमेह के बिना चूहों हैं, लेकिन वे पहले भी थे।",
+        "roman_hi": "unhonne kaha, \"are, hamare paas chaar maheene se madhumeh ke bina choohon hain, lekin we pehle bhi the."
+      },
+      {
+        "src": "埃胡德·乌尔博士（新斯科舍省哈利法克斯市达尔豪西大学医学教授，加拿大糖尿病协会临床与科学部门教授）提醒，这项研究仍处在早期阶段。",
+        "ref": "डॉ. एहुड उर, नोवा स्कोटिया के हैलिफ़ैक्स में डलहौज़ी विश्वविद्यालय में चिकित्सा के प्रोफ़ेसर और कनाडाई डायबिटीज़ एसोसिएशन के नैदानिक ​​और वैज्ञानिक विभाग के अध्यक्ष ने आगाह किया कि शोध अभी भी अपने शुरुआती दिनों में है.",
+        "hyp": "डॉ. Ehud Url (डार्हसी विश्वविद्यालय, Halifax, Nova Scotia में मेडिकल के प्रोफेसर और कनाडा के मधुमेह संघ के नैदानिक और वैज्ञानिक विभाग के प्रोफेसर) ने कहा कि यह अध्ययन अभी भी प्रारंभिक चरण में है।",
+        "roman_hi": "do. Ehud Url (daarhsi vishvvidyalay, Halifax, Nova Scotia mein medikal ke prophesar aur kanada ke madhumeh sangh ke naidanik aur vaigyanik vibhaag ke prophesar) ne kaha ki yeh adhyyan abhi bhi praarambhik charan mein hai."
+      },
+      {
+        "src": "和其他一些专家一样，他对糖尿病能否治愈持怀疑态度。他指出，这些发现与已患有 1 型糖尿病的人无关。",
+        "ref": "कुछ अन्य विशेषज्ञों की तरह, उन्हें इस बात पर संदेह है कि क्या मधुमेह को ठीक किया जा सकता है, यह देखते हुए कि इन निष्कर्षों की उन लोगों के लिए कोई प्रासंगिकता नहीं है जिन्हें पहले से ही टाइप 1 मधुमेह है.",
+        "hyp": "अन्य विशेषज्ञों की तरह, वह भी मधुमेह के इलाज के बारे में संदेह में हैं। उन्होंने कहा कि ये निष्कर्ष पहले से ही प्रकार 1 मधुमेह वाले लोगों से संबंधित नहीं हैं।",
+        "roman_hi": "anya visheshgyon ki tarah, woh bhi madhumeh ke ilaaj ke baare mein sandeh mein hain. unhonne kaha ki ye nishkrsha pehle se hi prakaar 1 madhumeh vaale logon se sambandhit nahin hain."
+      }
+    ],
+    "zho_Hans->eng_Latn": [
+      {
+        "src": "他补充道：“我们现在有 4 个月大没有糖尿病的老鼠，但它们曾经得过该病。”",
+        "ref": "\"We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+        "hyp": "He added: \"Well, we have rats that have been without diabetes for four months now, but they have had the disease\".",
+        "roman_hi": ""
+      },
+      {
+        "src": "埃胡德·乌尔博士（新斯科舍省哈利法克斯市达尔豪西大学医学教授，加拿大糖尿病协会临床与科学部门教授）提醒，这项研究仍处在早期阶段。",
+        "ref": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days.",
+        "hyp": "Dr. Ehud Urr (D.E.U.R.) is a professor of medicine at Dalhousie University in Halifax, Nova Scotia, and a professor in the Department of Clinical and Scientific Sciences at the Canadian Diabetes Association (CSA) who reminds us that the study is still in its early stages.",
+        "roman_hi": ""
+      },
+      {
+        "src": "和其他一些专家一样，他对糖尿病能否治愈持怀疑态度。他指出，这些发现与已患有 1 型糖尿病的人无关。",
+        "ref": "Like some other experts, he is skeptical about whether diabetes can be cured, noting that these findings have no relevance to people who already have Type 1 diabetes.",
+        "hyp": "Like other experts, he was skeptical about the cure for diabetes. He noted that the findings were unrelated to people who had already had type 1 diabetes.",
+        "roman_hi": ""
+      }
+    ],
+    "yue_Hant->hin_Deva": [
+      {
+        "src": "他補充說：「我們現在有 4 個月大的老鼠，牠們現在沒有糖尿病，但過去曾患糖尿病。」",
+        "ref": "उन्होंने कहा “कि अब हमारे पास 4 महीने उम्र वाले चूहे हैं जिन्हें मधुमेह नहीं है जो मधुमेह के रोगी थे। ”",
+        "hyp": "और उन्होंने कहा, \"हमारे पास चार महीने के चूहे हैं, जो अब मधुमेह से मुक्त हैं, लेकिन पहले मधुमेह से पीड़ित थे।\"",
+        "roman_hi": "aur unhonne kaha, \"hamare paas chaar maheene ke choohe hain, jo ab madhumeh se mukt hain, lekin pehle madhumeh se peedit the.\""
+      },
+      {
+        "src": "位於新斯科舍省哈利法克斯的達爾豪西大學醫學教授、加拿大糖尿病協會臨床與科學部門主席埃胡德·烏爾醫生警告，這項研究仍處於早期階段。",
+        "ref": "डॉ. एहुड उर, नोवा स्कोटिया के हैलिफ़ैक्स में डलहौज़ी विश्वविद्यालय में चिकित्सा के प्रोफ़ेसर और कनाडाई डायबिटीज़ एसोसिएशन के नैदानिक ​​और वैज्ञानिक विभाग के अध्यक्ष ने आगाह किया कि शोध अभी भी अपने शुरुआती दिनों में है.",
+        "hyp": "डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ. Ehud Url, डॉ",
+        "roman_hi": "do. Ehud Url, do. Ehud Url, do. Ehud Url, do. Ehud Url, do. Ehud Url, do. Ehud Url, do. Ehud Url, do. Ehud Url, do. Ehud Url, do. Ehud Url, do"
+      },
+      {
+        "src": "和其他專家一樣，他對能否治愈​​糖尿病抱懷疑態度，並指出該等發現與1型糖尿病患者並不相關。",
+        "ref": "कुछ अन्य विशेषज्ञों की तरह, उन्हें इस बात पर संदेह है कि क्या मधुमेह को ठीक किया जा सकता है, यह देखते हुए कि इन निष्कर्षों की उन लोगों के लिए कोई प्रासंगिकता नहीं है जिन्हें पहले से ही टाइप 1 मधुमेह है.",
+        "hyp": "अन्य विशेषज्ञों की तरह, वह मधुमेह के इलाज के बारे में संदेह में हैं और कहते हैं कि यह प्रकार 1 मधुमेह के साथ कोई संबंध नहीं है।",
+        "roman_hi": "anya visheshgyon ki tarah, woh madhumeh ke ilaaj ke baare mein sandeh mein hain aur kahte hain ki yeh prakaar 1 madhumeh ke saath koi sambandh nahin hai."
+      }
+    ],
+    "yue_Hant->eng_Latn": [
+      {
+        "src": "他補充說：「我們現在有 4 個月大的老鼠，牠們現在沒有糖尿病，但過去曾患糖尿病。」",
+        "ref": "\"We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+        "hyp": "He added, \"We have rats that are four months old and they're not diabetic now, but they've had diabetes in the past\".",
+        "roman_hi": ""
+      },
+      {
+        "src": "位於新斯科舍省哈利法克斯的達爾豪西大學醫學教授、加拿大糖尿病協會臨床與科學部門主席埃胡德·烏爾醫生警告，這項研究仍處於早期階段。",
+        "ref": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days.",
+        "hyp": "Dr. Ehud Urr, professor of medicine at Dalhousie University in Halifax, Nova Scotia, and president of the Canadian Diabetes Association's Department of Clinical and Scientific Affairs, warned that the study was still in its early stages.",
+        "roman_hi": ""
+      },
+      {
+        "src": "和其他專家一樣，他對能否治愈​​糖尿病抱懷疑態度，並指出該等發現與1型糖尿病患者並不相關。",
+        "ref": "Like some other experts, he is skeptical about whether diabetes can be cured, noting that these findings have no relevance to people who already have Type 1 diabetes.",
+        "hyp": "Like other experts, he was skeptical about the cure for diabetes and pointed out that the findings were not relevant to type 1 diabetes.",
+        "roman_hi": ""
+      }
+    ],
+    "zho_Hant->hin_Deva": [
+      {
+        "src": "「我們有 4 個月大曾經罹患糖尿病老鼠現在沒有糖尿病了」他補充道。",
+        "ref": "उन्होंने कहा “कि अब हमारे पास 4 महीने उम्र वाले चूहे हैं जिन्हें मधुमेह नहीं है जो मधुमेह के रोगी थे। ”",
+        "hyp": "\"हमारे पास चार महीने के मधुमेह वाले चूहे हैं जो अब मधुमेह से मुक्त हैं\", उन्होंने कहा।",
+        "roman_hi": "\"hamare paas chaar maheene ke madhumeh vaale choohe hain jo ab madhumeh se mukt hain\", unhonne kaha."
+      },
+      {
+        "src": "位於新斯科舍省哈利法克斯的戴爾豪斯大學醫學教授、加拿大糖尿病協會臨床及科學部門主席埃胡德·烏爾 (Ehud Ur) 醫師警告說，此研究仍在初期階段。",
+        "ref": "डॉ. एहुड उर, नोवा स्कोटिया के हैलिफ़ैक्स में डलहौज़ी विश्वविद्यालय में चिकित्सा के प्रोफ़ेसर और कनाडाई डायबिटीज़ एसोसिएशन के नैदानिक ​​और वैज्ञानिक विभाग के अध्यक्ष ने आगाह किया कि शोध अभी भी अपने शुरुआती दिनों में है.",
+        "hyp": "हलिफ़ॉक्स, न्यू स्कॉटिश में डेलहाउस विश्वविद्यालय में चिकित्सा के प्रोफेसर और कनाडा के मधुमेह संघ के नैदानिक और वैज्ञानिक विभाग के अध्यक्ष, डॉक्टर Ehud Ur ने चेतावनी दी कि यह अध्ययन अभी भी प्रारंभिक चरण में है।",
+        "roman_hi": "halifoks, nyoo skotish mein delhaus vishvvidyalay mein chikitsa ke prophesar aur kanada ke madhumeh sangh ke naidanik aur vaigyanik vibhaag ke adhyksha, doktar Ehud Ur ne chetavni di ki yeh adhyyan abhi bhi praarambhik charan mein hai."
+      },
+      {
+        "src": "如同其他專家，他對糖尿病是否可以治癒存疑，並指出這些發現與已經患有第一型糖尿病的人無關。",
+        "ref": "कुछ अन्य विशेषज्ञों की तरह, उन्हें इस बात पर संदेह है कि क्या मधुमेह को ठीक किया जा सकता है, यह देखते हुए कि इन निष्कर्षों की उन लोगों के लिए कोई प्रासंगिकता नहीं है जिन्हें पहले से ही टाइप 1 मधुमेह है.",
+        "hyp": "अन्य विशेषज्ञों की तरह, उन्होंने मधुमेह के इलाज के बारे में संदेह व्यक्त किया और कहा कि यह निष्कर्ष पहले से ही प्रकार 1 मधुमेह वाले लोगों से संबंधित नहीं है।",
+        "roman_hi": "anya visheshgyon ki tarah, unhonne madhumeh ke ilaaj ke baare mein sandeh vyakt kiya aur kaha ki yeh nishkrsha pehle se hi prakaar 1 madhumeh vaale logon se sambandhit nahin hai."
+      }
+    ],
+    "bod_Tibt->hin_Deva": [
+      {
+        "src": "\"ད་སྐབས་ང་ཚོར་ལོ་4སོན་པའི་ཙི་ཙི་གཅིན་སྙི་ན་ཚ་མེད་པ་འགའ་ཡོད་པ་དག་དེ་སྔོན་གཅིན་སྙི་ན་མྱོང་ཡོད།\" ཁོས་བཤད།",
+        "ref": "उन्होंने कहा “कि अब हमारे पास 4 महीने उम्र वाले चूहे हैं जिन्हें मधुमेह नहीं है जो मधुमेह के रोगी थे। ”",
+        "hyp": "\"हमारे पास चार साल के चूहों और चूहे हैं जो बीमार नहीं हैं, और वे पहले भी चूहे थे\", उन्होंने कहा।",
+        "roman_hi": "\"hamare paas chaar saal ke choohon aur choohe hain jo beemaar nahin hain, aur we pehle bhi choohe the\", unhonne kaha."
+      },
+      {
+        "src": "ན་ཝ་སྐོ་ཊིཡའི་ཧ་ལི་ཕེཀྶ་ཀྱི་དྷ་ལ་ཧོསི་གཙུག་ལག་སློབ་གཉེར་ཁང་གི་སྨན་གྱི་སློབ་དཔོ་ཆེན་པོ་དང་ཁེ་ན་ཌའི་གཅིན་སྙི་ཚོགས་པའི་འཕྲོད་བསྟེན་དང་ཚན་རིག་ཚན་པའི་འགན་འཛིན་ཌོཀ་ཌར་ཨེ་ཧོཌ་ཨོར་ལགས་ནས་བརྟག་དཔྱད་འདི་ལས་རིམ་ཐོག་མའི་ནང་ཡོད་ཆེས་ནན་བརྗོད་བྱས་འདུག",
+        "ref": "डॉ. एहुड उर, नोवा स्कोटिया के हैलिफ़ैक्स में डलहौज़ी विश्वविद्यालय में चिकित्सा के प्रोफ़ेसर और कनाडाई डायबिटीज़ एसोसिएशन के नैदानिक ​​और वैज्ञानिक विभाग के अध्यक्ष ने आगाह किया कि शोध अभी भी अपने शुरुआती दिनों में है.",
+        "hyp": "डॉ. एहॉड आर, जो डल्होस विश्वविद्यालय, नावास्का के हलीफेक में एक चिकित्सा विशेषज्ञ हैं और कनाडा के कुक्कुट संघ के स्वास्थ्य और वैज्ञानिक हैं, ने जोर देकर कहा कि यह परीक्षण पहले चरण में है।",
+        "roman_hi": "do. ehod aar, jo dalhos vishvvidyalay, naavaska ke haleephek mein ek chikitsa visheshgya hain aur kanada ke kukkut sangh ke svaasthya aur vaigyanik hain, ne jor dekar kaha ki yeh pareekshan pehle charan mein hai."
+      },
+      {
+        "src": "ཆེད་ལས་པ་གཞན་པ་ཁག་ཅིག་བཞིན་ཁོང་ཡང་གཅིན་སྙི་གསེང་དྲག་ཡོང་མིན་དོགས་གཞི་བྱེད་མཁན་ཞིག་ཡིན། གྲུབ་དོན་རྙེད་སོན་བྱུང་བ་དག་ནི་གཅིན་སྙི་རིགས་ 1 ཡོད་པ་ཚོ་ལ་འབྲེལ་བ་ཅིག་ཀྱང་མེད།",
+        "ref": "कुछ अन्य विशेषज्ञों की तरह, उन्हें इस बात पर संदेह है कि क्या मधुमेह को ठीक किया जा सकता है, यह देखते हुए कि इन निष्कर्षों की उन लोगों के लिए कोई प्रासंगिकता नहीं है जिन्हें पहले से ही टाइप 1 मधुमेह है.",
+        "hyp": "अन्य कामगारों की तरह, वह भी इस बारे में संदेह में था कि क्या खोकला ठीक हो जाएगा। निष्कर्षों का कोई संबंध नहीं है कि खोकला 1 के साथ।",
+        "roman_hi": "anya kaamgaron ki tarah, woh bhi is baare mein sandeh mein tha ki kya khokla theek ho jaaega. nishkrshon ka koi sambandh nahin hai ki khokla 1 ke saath."
+      }
+    ],
+    "bod_Tibt->eng_Latn": [
+      {
+        "src": "\"ད་སྐབས་ང་ཚོར་ལོ་4སོན་པའི་ཙི་ཙི་གཅིན་སྙི་ན་ཚ་མེད་པ་འགའ་ཡོད་པ་དག་དེ་སྔོན་གཅིན་སྙི་ན་མྱོང་ཡོད།\" ཁོས་བཤད།",
+        "ref": "\"We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+        "hyp": "\"We have some mice that have been infected for four years now and have had some mice that have been infected before\", he said.",
+        "roman_hi": ""
+      },
+      {
+        "src": "ན་ཝ་སྐོ་ཊིཡའི་ཧ་ལི་ཕེཀྶ་ཀྱི་དྷ་ལ་ཧོསི་གཙུག་ལག་སློབ་གཉེར་ཁང་གི་སྨན་གྱི་སློབ་དཔོ་ཆེན་པོ་དང་ཁེ་ན་ཌའི་གཅིན་སྙི་ཚོགས་པའི་འཕྲོད་བསྟེན་དང་ཚན་རིག་ཚན་པའི་འགན་འཛིན་ཌོཀ་ཌར་ཨེ་ཧོཌ་ཨོར་ལགས་ནས་བརྟག་དཔྱད་འདི་ལས་རིམ་ཐོག་མའི་ནང་ཡོད་ཆེས་ནན་བརྗོད་བྱས་འདུག",
+        "ref": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days.",
+        "hyp": "Dr. Ehudor, a senior medical researcher at Dalhousie University in Halifax, Nova Scotia, and a senior scientist in health and science at the Canadian Cancer Society, stressed that the test was in the early stages.",
+        "roman_hi": ""
+      },
+      {
+        "src": "ཆེད་ལས་པ་གཞན་པ་ཁག་ཅིག་བཞིན་ཁོང་ཡང་གཅིན་སྙི་གསེང་དྲག་ཡོང་མིན་དོགས་གཞི་བྱེད་མཁན་ཞིག་ཡིན། གྲུབ་དོན་རྙེད་སོན་བྱུང་བ་དག་ནི་གཅིན་སྙི་རིགས་ 1 ཡོད་པ་ཚོ་ལ་འབྲེལ་བ་ཅིག་ཀྱང་མེད།",
+        "ref": "Like some other experts, he is skeptical about whether diabetes can be cured, noting that these findings have no relevance to people who already have Type 1 diabetes.",
+        "hyp": "Like many other contractors, he was also concerned about the possibility of a cure for acne. The findings were unrelated to those with type 1 acne.",
+        "roman_hi": ""
+      }
+    ],
+    "uig_Arab->hin_Deva": [
+      {
+        "src": "ئۇ «4 ئايلىق بۇ چاشقاندا ئەمدى دىيابېت يوق» دېدى.",
+        "ref": "उन्होंने कहा “कि अब हमारे पास 4 महीने उम्र वाले चूहे हैं जिन्हें मधुमेह नहीं है जो मधुमेह के रोगी थे। ”",
+        "hyp": "उसने कहा कि चार महीने की चूहा अब मधुमेह से मुक्त है।",
+        "roman_hi": "usne kaha ki chaar maheene ki chooha ab madhumeh se mukt hai."
+      },
+      {
+        "src": "نوۋا سكوتىيە ھالىفاكستىكى دالھاۋس ئۇنىۋېرسىتېتىنىڭ تېببىي پىروفېسسورى ھەمدە كانادا دىيابېت بىرلەشمىسى تېبابەت ۋە ئىلىم-پەن بۆلۈمىنىڭ باشلىقى دوكتور ئېھۇد ئۇر بۇ تەتقىقاتنى تېخى دەسلەپكى باسقۇچتا دەپ ئاگاھلاندۇردى.",
+        "ref": "डॉ. एहुड उर, नोवा स्कोटिया के हैलिफ़ैक्स में डलहौज़ी विश्वविद्यालय में चिकित्सा के प्रोफ़ेसर और कनाडाई डायबिटीज़ एसोसिएशन के नैदानिक ​​और वैज्ञानिक विभाग के अध्यक्ष ने आगाह किया कि शोध अभी भी अपने शुरुआती दिनों में है.",
+        "hyp": "नोवा स्कॉटलैंड के डल्हाउस विश्वविद्यालय के चिकित्सा प्रोफेसर और कनाडा के मधुमेह संघ के चिकित्सा और विज्ञान विभाग के प्रमुख डॉ. अहद उर ने चेतावनी दी कि यह अध्ययन अभी प्रारंभिक चरण में है।",
+        "roman_hi": "nova skotlaind ke dalhaus vishvvidyalay ke chikitsa prophesar aur kanada ke madhumeh sangh ke chikitsa aur vigyaan vibhaag ke pramukh do. ahad ur ne chetavni di ki yeh adhyyan abhi praarambhik charan mein hai."
+      },
+      {
+        "src": "باشقا مۇتەخەسسىسلەرگە ئوخشاشلا، ئۇمۇ دىيابېتنى داۋالىغىلى بولىدىغان-بولمايدىغانلىقىغا گۇمان بىلەن قارايدۇ ھەمدە بۇ بايقاشلارنىڭ 1-تۈرلۈك دىيابېت بار كىشىلەرگە مۇناسىۋىتى يوقلۇقىنى تەكىتلەيدۇ.",
+        "ref": "कुछ अन्य विशेषज्ञों की तरह, उन्हें इस बात पर संदेह है कि क्या मधुमेह को ठीक किया जा सकता है, यह देखते हुए कि इन निष्कर्षों की उन लोगों के लिए कोई प्रासंगिकता नहीं है जिन्हें पहले से ही टाइप 1 मधुमेह है.",
+        "hyp": "अन्य विशेषज्ञों की तरह, वह भी संदेह में है कि मधुमेह का इलाज किया जा सकता है या नहीं और यह निष्कर्ष है कि यह प्रकार 1 मधुमेह वाले लोगों से संबंधित नहीं है।",
+        "roman_hi": "anya visheshgyon ki tarah, woh bhi sandeh mein hai ki madhumeh ka ilaaj kiya jaa sakta hai yaa nahin aur yeh nishkrsha hai ki yeh prakaar 1 madhumeh vaale logon se sambandhit nahin hai."
+      }
+    ],
+    "uig_Arab->eng_Latn": [
+      {
+        "src": "ئۇ «4 ئايلىق بۇ چاشقاندا ئەمدى دىيابېت يوق» دېدى.",
+        "ref": "\"We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+        "hyp": "He said that this 4-month-old mouse is no longer diabetic.",
+        "roman_hi": ""
+      },
+      {
+        "src": "نوۋا سكوتىيە ھالىفاكستىكى دالھاۋس ئۇنىۋېرسىتېتىنىڭ تېببىي پىروفېسسورى ھەمدە كانادا دىيابېت بىرلەشمىسى تېبابەت ۋە ئىلىم-پەن بۆلۈمىنىڭ باشلىقى دوكتور ئېھۇد ئۇر بۇ تەتقىقاتنى تېخى دەسلەپكى باسقۇچتا دەپ ئاگاھلاندۇردى.",
+        "ref": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days.",
+        "hyp": "Dr. Uhud Ur, a medical professor at the University of Halifax in Dalhousie, Nova Scotia, and head of the department of medicine and science at the Canadian Diabetes Association, warned that the study was still in its early stages.",
+        "roman_hi": ""
+      },
+      {
+        "src": "باشقا مۇتەخەسسىسلەرگە ئوخشاشلا، ئۇمۇ دىيابېتنى داۋالىغىلى بولىدىغان-بولمايدىغانلىقىغا گۇمان بىلەن قارايدۇ ھەمدە بۇ بايقاشلارنىڭ 1-تۈرلۈك دىيابېت بار كىشىلەرگە مۇناسىۋىتى يوقلۇقىنى تەكىتلەيدۇ.",
+        "ref": "Like some other experts, he is skeptical about whether diabetes can be cured, noting that these findings have no relevance to people who already have Type 1 diabetes.",
+        "hyp": "Like other experts, he is questioning whether diabetes can be cured and suggests that these findings are unrelated to people with type 1 diabetes.",
+        "roman_hi": ""
+      }
+    ]
+  }
+}
